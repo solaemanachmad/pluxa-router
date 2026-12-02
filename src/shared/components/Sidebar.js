@@ -110,25 +110,18 @@ export default function Sidebar({ onClose }) {
 
   return (
     <>
-      <aside className="flex w-72 flex-col border-r border-border-subtle bg-vibrancy backdrop-blur-xl transition-colors duration-300 min-h-full">
-        {/* Traffic lights */}
-        <div className="flex items-center gap-2 px-6 pt-5 pb-2">
-          <div className="w-3 h-3 rounded-full bg-[#FF5F56]" />
-          <div className="w-3 h-3 rounded-full bg-[#FFBD2E]" />
-          <div className="w-3 h-3 rounded-full bg-[#27C93F]" />
-        </div>
-
+      <aside className="flex w-64 flex-col border-r border-border-subtle bg-surface transition-colors duration-300 min-h-full">
         {/* Logo */}
-        <div className="px-6 py-4 flex flex-col gap-2">
-          <Link href="/dashboard" className="flex items-center gap-3">
-            <div className="flex items-center justify-center size-9 rounded-[10px] bg-gradient-to-br from-brand-500 to-brand-700 shadow-[var(--shadow-warm)]">
-              <span className="material-symbols-outlined text-white text-[20px]">hub</span>
+        <div className="px-5 py-4 border-b border-border-subtle flex flex-col gap-2">
+          <Link href="/dashboard" className="flex items-center gap-2.5">
+            <div className="flex items-center justify-center size-7 rounded-[7px] bg-text-main text-bg font-bold text-[14px]">
+              P
             </div>
-            <div className="flex flex-col">
-              <h1 className="text-lg font-semibold tracking-tight text-text-main">
+            <div className="flex items-baseline gap-2">
+              <h1 className="text-[15px] font-semibold tracking-tight text-text-main">
                 {APP_CONFIG.name}
               </h1>
-              <span className="text-xs text-text-muted">v{APP_CONFIG.version}</span>
+              <span className="text-[11px] font-mono text-text-muted">v{APP_CONFIG.version}</span>
             </div>
           </Link>
           {updateInfo && (
@@ -292,9 +285,9 @@ export default function Sidebar({ onClose }) {
               ) : null;
             })}
 
-            {/* Remote */}
+            {/* Pluxa Console */}
             <a
-              href="https://9remote.cc"
+              href="https://pluxa.tech/console"
               target="_blank"
               rel="noreferrer"
               onClick={onClose}
@@ -304,17 +297,15 @@ export default function Sidebar({ onClose }) {
               )}
             >
               <span className="material-symbols-outlined text-[18px] group-hover:text-primary transition-colors">
-                computer
+                terminal
               </span>
-              <span className="text-[13px] font-medium">9Remote</span>
-              <span className="ml-auto text-[10px] font-semibold px-1.5 py-0.5 rounded-[3px] bg-orange-500/15 text-orange-400">
-                HOT
-              </span>
+              <span className="text-[13px] font-medium">Pluxa Console</span>
+              <span className="ml-auto text-xs text-text-muted">↗</span>
             </a>
 
-            {/* 9English */}
+            {/* Pluxa Research */}
             <a
-              href="https://9english.net/"
+              href="https://research.pluxa.tech"
               target="_blank"
               rel="noreferrer"
               onClick={onClose}
@@ -324,9 +315,10 @@ export default function Sidebar({ onClose }) {
               )}
             >
               <span className="material-symbols-outlined text-[18px] group-hover:text-primary transition-colors">
-                translate
+                menu_book
               </span>
-              <span className="text-[13px] font-medium">9English</span>
+              <span className="text-[13px] font-medium">Research</span>
+              <span className="ml-auto text-xs text-text-muted">↗</span>
             </a>
 
             {/* Settings */}
