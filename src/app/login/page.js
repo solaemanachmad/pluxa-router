@@ -155,7 +155,12 @@ export default function LoginPage() {
       <div className="landing-grid absolute inset-0 pointer-events-none" aria-hidden="true" />
       <div className="relative z-10 w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-text-main text-bg font-bold text-base mb-3">P</div>
+          <div className="inline-flex items-center justify-center mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 100" width="38" height="34">
+              <path className="fill-[#141323] dark:fill-white" d="M15 83 C9 79 9 73 15 67 L70 15 C78 7 91 7 97 12 C103 16 101 22 95 28 L40 80 C32 88 21 88 15 83Z" />
+              <path className="fill-[#7047F5] dark:fill-[#9670FF]" d="M15 13 C22 8 34 9 42 17 L96 69 C102 75 102 81 96 85 C89 90 77 88 69 80 L15 29 C8 23 8 17 15 13Z" />
+            </svg>
+          </div>
           <h1 className="text-2xl font-semibold tracking-tight text-text-main mb-1.5">Pluxa Router</h1>
           <p className="text-sm text-text-muted">
             {samlAvailable
